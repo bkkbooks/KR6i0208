@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0208/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0208/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說轉有經
+  identifiers:
+    krp: KR6i0208
+    cbeta: T14n0576
+    cbeta_old_id: T14n0576
+    authorityid: CA0004160
+    json_key: T0576
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0576.xml
+    old_id: T14n0576
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0208_000-T.yaml, hash: 'sha256:27862ed4b500603c6c9b07cfa872590b0f63977e527c8bf8f84d57492cafec8b'}
+  - {seq: 1, filename: KR6i0208_001-T.yaml, hash: 'sha256:bd644adcfedbb3468699527556579476cdefb9d3fcb1158ef3739a4c214116f7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0208_000-T.markers.yaml, hash: 'sha256:9725a1f1d3cc1e3bc94cb9d6d27c1dea1674f9b81028fada29bf1815f450e765'}
+  - {seq: 1, role: markers, filename: assets/KR6i0208_001-T.markers.yaml, hash: 'sha256:1cde51563788da421b917b9c9929c379a0434ce0ba26c730fae2457a30d69f4e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0208_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 697
+  label: 佛說轉有經
+  type: juan
+  level: 1
+hash: sha256:8adc7095cc398d0e0bd92767421caf0b7d5edf7f084340499d0b67f0c78f1335

@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0208/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說轉有經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0576.xml
+    old_id: T14n0576
+hash: sha256:27862ed4b500603c6c9b07cfa872590b0f63977e527c8bf8f84d57492cafec8b
